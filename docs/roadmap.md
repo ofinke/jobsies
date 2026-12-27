@@ -11,7 +11,8 @@ The development roughly follows this path
   - [X] v0.2.6 - Page for monitoring celery worker and jobsies scheduling (look at /sibson/redbeat as a celery scheduler) and mobile friendly UI
 - [X] v0.3.0 - ~~Reusable services, generic configuration template for credentials, jobsies as a plugin system, monitoring results as charts, and db population on first start as part of entrypoint.sh script~~
   - [ ] v O.3.1 - cleanup of the project, image deployment to docker registrynad pypi and figuring out what next
-- [] v?.?.? - Frontend rebuild into modern framework but still server via fastapi server
+  - [ ] v O.3.2 - Expand the missing REST Api
+- [] v0.4.0 - Frontend rebuild into Vue framework but still server via fastapi server
 
 # Features
 

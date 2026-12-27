@@ -5,7 +5,6 @@ __pycache__/
 .ruff_cache
 .pytest_cache
 .mypy_cache
-notebooks
 data
 celerybeat-schedule
 celerybeat.pid
@@ -14,3 +13,6 @@ Dockerfile
 docker-compose.yml
 .env
 .env.container
+.agents
+.opencode
+.vscode

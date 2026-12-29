@@ -17,7 +17,7 @@ services:
   # Creates and validates the database before the app and worker start
   setup:
     container_name: jobsies-setup
-    build: .
+    image: ofinke/jobsies:latest
     command: ["setup"]
     restart: "no"
     env_file:
@@ -28,7 +28,7 @@ services:
   # Worker is responsible for durable execution
   worker:
     container_name: jobsies-worker
-    build: .
+    image: ofinke/jobsies:latest
     command: ["worker"]
     restart: unless-stopped
     env_file:
@@ -48,7 +48,7 @@ services:
   # App handles user interface
   app:
     container_name: jobsies-app
-    build: .
+    image: ofinke/jobsies:latest
     command: ["app"]
     restart: unless-stopped
     ports:
